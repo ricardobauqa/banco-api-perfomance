@@ -9,7 +9,7 @@ export default function () {
     const url = 'http://localhost:3000/login';
     const payload = JSON.stringify({
         username: 'julio.lima',
-        password: '123456'
+        senha: '123456'
     });
     const params = {
         headers: {
